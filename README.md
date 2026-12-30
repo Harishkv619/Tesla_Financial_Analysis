@@ -28,11 +28,10 @@ Tools & Skills
 
 Project Files
 
-File| Description
-Excel Financial Model| Interactive financial model and calculations
-Financial Analysis Report| Detailed project methodology and findings
-PowerPoint Presentation| Project presentation
-Presentation PDF| PDF version of the presentation
+- [Download Excel Financial Model](./Tesla_Financial_Model.xlsx)
+- [View Financial Analysis Report (PDF)](./Tesla_Financial_Analysis_Report_Harish_Kizhakke_Valappil.pdf)
+- [View PowerPoint Presentation (PPTX)](./Tesla_Financial_Analysis_Harish.pptx)
+- [View Presentation (PDF)](./Tesla_Financial_Analysis_Harish.pdf)
 
 Important Notes & Limitations
 
